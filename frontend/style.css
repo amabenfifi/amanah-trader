@@ -1,0 +1,82 @@
+/* --- AMANAH TRADER THEME (Dark & Gold) --- */
+
+/* 1. Fond général de l'application (Noir Profond) */
+.stApp {
+    background-color: #050505;
+    background-image: linear-gradient(to bottom, #050505, #1a1a1a);
+    color: #ffffff;
+}
+
+/* 2. Les Titres (H1, H2, H3) en OR */
+h1, h2, h3 {
+    color: #D4AF37 !important; /* Code couleur Or */
+    font-family: 'Helvetica Neue', sans-serif;
+    font-weight: 600;
+}
+
+h1 {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0px 0px 10px rgba(212, 175, 55, 0.3);
+}
+
+/* 3. Les Cartes de Métriques (Prix, Ratios) */
+div[data-testid="metric-container"] {
+    background-color: #1E1E1E;
+    border: 1px solid #333;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid #D4AF37; /* Petite barre dorée à gauche */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s;
+}
+
+div[data-testid="metric-container"]:hover {
+    transform: translateY(-5px); /* Effet de levitation au survol */
+}
+
+/* 4. Le Bouton Principal (Bouton d'action) */
+.stButton > button {
+    background: linear-gradient(90deg, #D4AF37 0%, #AA8A2E 100%);
+    color: #000000;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.stButton > button:hover {
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.5); /* Lueur dorée */
+    color: #fff;
+}
+
+/* 5. Les champs de texte (Input) */
+.stTextInput > div > div > input {
+    background-color: #121212;
+    color: #ffffff;
+    border: 1px solid #444;
+    border-radius: 5px;
+}
+
+.stTextInput > div > div > input:focus {
+    border-color: #D4AF37;
+    box-shadow: 0 0 5px rgba(212, 175, 55, 0.5);
+}
+
+/* 6. Les boîtes de message (Succès / Erreur) */
+.stSuccess {
+    background-color: rgba(0, 255, 0, 0.1);
+    border-left-color: #00ff00;
+}
+
+.stError {
+    background-color: rgba(255, 0, 0, 0.1);
+    border-left-color: #ff0000;
+}
+
+/* 7. Spinner de chargement */
+.stSpinner > i {
+    border-color: #D4AF37 !important;
+}
